@@ -158,11 +158,6 @@ Secrets, passed with `secrets: inherit`:
 | `REPOBUDDY_APP_ID` | The GitHub App that pushes the changeset. A push made with `GITHUB_TOKEN` would not re-run the required checks. |
 | `REPOBUDDY_APP_PRIVATE_KEY` | The same App's private key. |
 
-The old names, `AUTOFIX_APP_ID` and `AUTOFIX_APP_PRIVATE_KEY`, are still accepted
-until this workflow is removed. The workflow uses them only when
-`REPOBUDDY_APP_ID` is not set, so a caller that passes both gets the repobuddy
-App.
-
 Without them, the workflow still blocks what it should block, but it fails on
 PRs where it would have written a changeset.
 
